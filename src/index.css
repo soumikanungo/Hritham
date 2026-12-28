@@ -1,0 +1,107 @@
+@import "tailwindcss";
+body{
+  font-family: "Red Hat Display", sans-serif;
+  background-color: #f1f7f2;
+}
+.heading{
+  font-family: "Newsreader", serif;
+}
+
+@keyframes heroFadeUp {
+          from {
+            opacity: 0;
+            transform: translateY(22px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        .hero-content-enter {
+          animation: heroFadeUp 900ms ease both;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .hero-content-enter {
+            animation: none;
+          }
+        }
+
+/* Testimonials */
+
+@keyframes testimonialFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.testimonial-enter {
+  animation: testimonialFade 0.8s ease both;
+}
+@keyframes testimonialEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.testimonial-enter {
+  animation: testimonialEnter 700ms ease both;
+}
+
+
+.whatsapp-float {
+  animation: whatsapp-bounce 3s ease-in-out infinite;
+}
+
+.whatsapp-pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: #25d366;
+  z-index: -1;
+  animation: whatsapp-pulse 2s ease-out infinite;
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+@keyframes whatsapp-bounce {
+  0%, 85%, 100% {
+    transform: translateY(0);
+  }
+
+  90% {
+    transform: translateY(-5px);
+  }
+
+  95% {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float,
+  .whatsapp-pulse {
+    animation: none;
+  }
+}
